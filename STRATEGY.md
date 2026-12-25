@@ -57,3 +57,5 @@ when some element is in no subset. Python standard library only.
   34 ms, size 5 → 59 ms, sizes 3–7 → 25 ms, sizes 5–10 → 30 ms;
   U=30 M=42 sizes 4–8 → 2.9 ms. Answers 5–15. These are unfiltered;
   the hidden instances are sized so the reference stays fast.
+
+Validated locally before submission.
